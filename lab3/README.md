@@ -1,5 +1,11 @@
-# Лабораторная работа 3. Кластеризация
+# Lab 3. Clustering
 
-Исходник `lab3.py`: k-means для pluton.csv, сравнение k-means, DBSCAN и иерархической кластеризации, сжатие цветовой палитры и дендрограмма votes.csv.
+`lab3.py` runs k-means on `pluton.csv`, compares k-means, DBSCAN and hierarchical clustering, compresses a colour palette, and builds a dendrogram for `votes.csv`.
 
-Файлы `pluton.csv`, `clustering_1.csv`, `clustering_2.csv`, `clustering_3.csv` и `votes.csv` положить рядом со скриптом. Запуск: `python lab3.py`. Рисунки пишутся в `figs/`, отчёт — в `lab3_SafinaDA.docx`.
+Put `pluton.csv`, `clustering_1.csv`, `clustering_2.csv`, `clustering_3.csv` and `votes.csv` next to the script. Run:
+
+```bash
+python lab3.py
+```
+
+Figures are written to `figs/`, and the report to `lab3_SafinaDA.docx`.

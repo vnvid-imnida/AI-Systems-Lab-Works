@@ -1,5 +1,11 @@
-# Лабораторная работа 2. Нейронные сети
+# Lab 2. Neural networks
 
-Исходник `lab2_SafinaDA.py`: один нейрон на наборах nn_0 и nn_1, сеть со скрытым слоем для nn_1 и свёрточный классификатор MNIST.
+`lab2_SafinaDA.py` trains one neuron on `nn_0.csv` and `nn_1.csv`, a network with a hidden layer for `nn_1.csv`, and a convolutional classifier for MNIST.
 
-Файлы `nn_0.csv`, `nn_0a.csv` и `nn_1.csv` положить рядом со скриптом. Запуск: `python lab2_SafinaDA.py`. Рисунки пишутся в `figures/`, сводка чисел — в `results.json`. MNIST скачивается в `data/` при первом запуске.
+Put `nn_0.csv`, `nn_0a.csv` and `nn_1.csv` next to the script. Run:
+
+```bash
+python lab2_SafinaDA.py
+```
+
+Figures are written to `figures/`, and the numeric summary to `results.json`. MNIST is downloaded into `data/` on the first run.

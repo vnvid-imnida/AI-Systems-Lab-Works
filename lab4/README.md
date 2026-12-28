@@ -1,5 +1,11 @@
-# Лабораторная работа 4. Ансамблевые методы
+# Lab 4. Ensemble methods
 
-Исходник `lab4_SafinaDA.py`: бэггинг на glass.csv, AdaBoost на vehicle.csv и стекинг для titanic_train.csv / titanic_test.csv.
+`lab4_SafinaDA.py` runs bagging on `glass.csv`, AdaBoost on `vehicle.csv`, and stacking on `titanic_train.csv` and `titanic_test.csv`.
 
-Файлы `glass.csv`, `vehicle.csv`, `titanic_train.csv` и `titanic_test.csv` положить рядом со скриптом. Запуск: `python lab4_SafinaDA.py`. Рисунки пишутся рядом со скриптом, сводка чисел — в `results_lab4.json`, предсказания для тестового файла — в `titanic_predictions.csv`.
+Put `glass.csv`, `vehicle.csv`, `titanic_train.csv` and `titanic_test.csv` next to the script. Run:
+
+```bash
+python lab4_SafinaDA.py
+```
+
+Figures are written next to the script, the numeric summary to `results_lab4.json`, and predictions for the test file to `titanic_predictions.csv`.
